@@ -1,0 +1,11 @@
+{
+  "id": "arbitration-interim-measures",
+  "department": "arbitration",
+  "title": "Обеспечительные меры при выводе активов",
+  "synthetic": true,
+  "query": "ответчик выводит активы, нужны обеспечительные меры и арест имущества",
+  "expected_mode": "full",
+  "expected_checklist": "interim-measures",
+  "expected_artifacts": ["00-priem.md", "04-strategiya.md", "06-redtim.md"],
+  "focus": "Обосновать риск, соразмерность, встречное обеспечение и доказательства."
+}

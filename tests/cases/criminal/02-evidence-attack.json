@@ -1,0 +1,11 @@
+{
+  "id": "criminal-evidence-attack",
+  "department": "criminal",
+  "title": "Оспаривание экспертизы и обыска",
+  "synthetic": true,
+  "query": "нужно оспорить экспертизу и обыск, заявить о недопустимости доказательств",
+  "expected_mode": "full",
+  "expected_checklist": "evidence-attack",
+  "expected_artifacts": ["02-dokazatelstva.md", "03-normy-praktika-proverka.md", "05-dokumenty/"],
+  "focus": "Проверить допустимость, компетенцию эксперта, порядок изъятия носителей."
+}

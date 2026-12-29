@@ -1,0 +1,11 @@
+{
+  "id": "criminal-pretrial-check",
+  "department": "criminal",
+  "title": "Задержание и мера пресечения",
+  "synthetic": true,
+  "query": "клиента задержали, решается мера пресечения, нужен срочный план защиты",
+  "expected_mode": "full",
+  "expected_checklist": "pretrial-check",
+  "expected_artifacts": ["00-priem.md", "04-strategiya.md", "05-dokumenty/"],
+  "focus": "Неотложные действия: статус, задержание, мера пресечения, жалобы/ходатайства."
+}

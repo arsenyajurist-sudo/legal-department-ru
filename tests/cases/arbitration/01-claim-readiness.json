@@ -1,0 +1,11 @@
+{
+  "id": "arbitration-claim-readiness",
+  "department": "arbitration",
+  "title": "Иск в арбитражный суд по задолженности",
+  "synthetic": true,
+  "query": "готовим иск в арбитражный суд на 860 100 рублей, есть претензия и УПД",
+  "expected_mode": "full",
+  "expected_checklist": "claim-readiness",
+  "expected_artifacts": ["00-priem.md", "02-dokazatelstva.md", "05-dokumenty/"],
+  "focus": "Проверить претензионный порядок, подсудность, доказательства и приложения."
+}

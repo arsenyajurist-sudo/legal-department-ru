@@ -1,0 +1,11 @@
+{
+  "id": "general-jurisdiction-deadlines",
+  "department": "general-jurisdiction",
+  "title": "Подсудность, сроки и госпошлина",
+  "synthetic": true,
+  "query": "куда подавать иск: районный суд или мировой судья, какой срок и госпошлина",
+  "expected_mode": "light",
+  "expected_checklist": "jurisdiction-deadlines",
+  "expected_artifacts": ["00-priem.md", "09-sroki.md"],
+  "focus": "Проверить подсудность, давность, сроки, пошлину и льготы."
+}

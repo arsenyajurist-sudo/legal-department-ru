@@ -1,0 +1,11 @@
+{
+  "id": "contracts-redline-negotiation",
+  "department": "contracts",
+  "title": "Протокол разногласий и переговорная позиция",
+  "synthetic": true,
+  "query": "нужен протокол разногласий и переговорная позиция по договору поставки",
+  "expected_mode": "light",
+  "expected_checklist": "redline-negotiation",
+  "expected_artifacts": ["04-strategiya.md", "05-dokumenty/", "08-klientu.md"],
+  "focus": "Собрать redline с приоритетами, желаемое/приемлемое/walk-away."
+}

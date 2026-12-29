@@ -1,0 +1,11 @@
+{
+  "id": "contracts-unfair-penalty",
+  "department": "contracts",
+  "title": "Неустойка 0,5% в день и односторонние права поставщика",
+  "synthetic": true,
+  "query": "неустойка 0,5% в день, одностороннее изменение цены и расторжение поставщиком",
+  "expected_mode": "full",
+  "expected_checklist": "unfair-terms",
+  "expected_artifacts": ["00-priem.md", "04-strategiya.md", "05-dokumenty/", "06-redtim.md"],
+  "focus": "Найти кабальные условия и предложить симметричные формулировки."
+}

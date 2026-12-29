@@ -1,0 +1,11 @@
+{
+  "id": "general-inheritance",
+  "department": "general-jurisdiction",
+  "title": "Наследство: пропущен срок и обязательная доля",
+  "synthetic": true,
+  "query": "наследство, пропущен срок принятия, инвалид II группы претендует на обязательную долю",
+  "expected_mode": "full",
+  "expected_checklist": "family-inheritance",
+  "expected_artifacts": ["00-priem.md", "04-strategiya.md", "05-dokumenty/"],
+  "focus": "Восстановление срока, состав наследников, обязательная доля, пошлина."
+}
