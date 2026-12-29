@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Локальные дела пользователей (демо и тесты не игнорируются)
+cases/
+!tests/
+
+# Служебное
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# Среда
+.idea/
+.vscode/

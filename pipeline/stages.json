@@ -1,0 +1,76 @@
+{
+  "schema": "legal-department-ru/pipeline.v1",
+  "version": "0.1.0",
+  "stages": [
+    {
+      "id": "01-priem",
+      "title": "Приём",
+      "roles": ["upravlyayushchiy", "sekretar"],
+      "artifacts": ["00-zadacha.md"],
+      "gate": "Цель, сторона, дедлайн, ожидаемый результат и ограничения зафиксированы. Если данных мало — вопросы записаны."
+    },
+    {
+      "id": "02-proverka",
+      "title": "Конфликт, полномочия, сроки",
+      "roles": ["sekretar", "specialist"],
+      "artifacts": ["00-priem.md"],
+      "gate": "Конфликт проверен, полномочия подтверждены, сроки и подсудность оценены, светофор выставлен."
+    },
+    {
+      "id": "03-fakty",
+      "title": "Факты и доказательства",
+      "roles": ["analitik", "sekretar"],
+      "artifacts": ["01-fakty.md", "02-dokazatelstva.md"],
+      "gate": "Хронология отделяет факты от предположений. Каждый факт связан с доказательством или пробелом."
+    },
+    {
+      "id": "04-pravo",
+      "title": "Нормы и практика",
+      "roles": ["analitik", "verifikator"],
+      "artifacts": ["03-normy-praktika.md", "03-normy-praktika-proverka.md"],
+      "gate": "Нормы и практика имеют реквизиты. Статусы проверки проставлены. Есть раздел «Можно цитировать»."
+    },
+    {
+      "id": "05-strategiya",
+      "title": "Стратегия и цена",
+      "roles": ["strateg", "specialist"],
+      "artifacts": ["04-strategiya.md"],
+      "gate": "2–3 линии, шансы с обоснованием, цена, план, развилки и «что ломает» описаны."
+    },
+    {
+      "id": "06-dokumenty",
+      "title": "Документы",
+      "roles": ["dokumentoved"],
+      "artifacts": ["05-dokumenty/"],
+      "gate": "Документ собран по структуре, содержит обязательные элементы, приложения и расчёт; неизвестное помечено."
+    },
+    {
+      "id": "07-redtim",
+      "title": "Ред-тим",
+      "roles": ["advokat-dyavola"],
+      "artifacts": ["06-redtim.md"],
+      "gate": "Найдены топ-уязвимости, возражения оппонента и вопросы суда; есть ранжирование."
+    },
+    {
+      "id": "08-pravka",
+      "title": "Правка",
+      "roles": ["redaktor", "dokumentoved"],
+      "artifacts": ["07-pravka.md"],
+      "gate": "Правки внесены или обосновано, почему не требовались. Журнал правок заполнен."
+    },
+    {
+      "id": "09-klientu",
+      "title": "Клиенту",
+      "roles": ["klientskiy"],
+      "artifacts": ["08-klientu.md"],
+      "gate": "Объяснение простым языком, варианты, рекомендация, что нужно от клиента, сроки."
+    },
+    {
+      "id": "10-sroki-zhurnal",
+      "title": "Сроки и журнал",
+      "roles": ["sekretar", "upravlyayushchiy"],
+      "artifacts": ["09-sroki.md", "10-zhurnal.md"],
+      "gate": "Даты и ответственные проставлены. Журнал содержит запись по каждой выполненной стадии. Реестр обновлён."
+    }
+  ]
+}

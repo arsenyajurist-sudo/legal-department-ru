@@ -1,0 +1,29 @@
+{
+  "schema": "legal-department-ru/case.v1",
+  "id": "2026-12-10_dogovor-postavki",
+  "department": "contracts",
+  "department_title": "Договорной отдел",
+  "pack": "",
+  "mode": "full",
+  "title": "Проверка договора поставки",
+  "client_label": "ООО «Северный Ветер» (вымышленное лицо)",
+  "synthetic": true,
+  "created": "2026-12-10",
+  "updated": "2026-12-10 18:00",
+  "deadline": "2026-12-15",
+  "status": "done",
+  "current_stage": "",
+  "stages": {
+    "01-priem": "done",
+    "02-proverka": "done",
+    "03-fakty": "done",
+    "04-pravo": "done",
+    "05-strategiya": "done",
+    "06-dokumenty": "done",
+    "07-redtim": "done",
+    "08-pravka": "done",
+    "09-klientu": "done",
+    "10-sroki-zhurnal": "done"
+  },
+  "route_note": "Договорной конвейер: playbook → карта условий → риски → redline → переговорная позиция → меморандум."
+}

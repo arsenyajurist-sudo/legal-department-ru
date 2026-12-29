@@ -1,0 +1,29 @@
+{
+  "schema": "legal-department-ru/case.v1",
+  "id": "2026-12-01_nasledstvo-dolya",
+  "department": "general-jurisdiction",
+  "department_title": "Отдел общей юрисдикции",
+  "pack": "",
+  "mode": "full",
+  "title": "Наследство: восстановление срока и обязательная доля",
+  "client_label": "Гражданин С. (вымышленное лицо)",
+  "synthetic": true,
+  "created": "2026-12-01",
+  "updated": "2026-12-01 17:00",
+  "deadline": "2026-12-15",
+  "status": "done",
+  "current_stage": "",
+  "stages": {
+    "01-priem": "done",
+    "02-proverka": "done",
+    "03-fakty": "done",
+    "04-pravo": "done",
+    "05-strategiya": "done",
+    "06-dokumenty": "done",
+    "07-redtim": "done",
+    "08-pravka": "done",
+    "09-klientu": "done",
+    "10-sroki-zhurnal": "done"
+  },
+  "route_note": "Общая юрисдикция: подсудность → срок принятия наследства → обязательная доля → иск."
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "legal-department-ru/case.v1",
+  "id": "2026-11-17_zashchita-ekonomika",
+  "department": "criminal",
+  "department_title": "Уголовный отдел",
+  "pack": "",
+  "mode": "full",
+  "title": "Защита по экономическому уголовному делу",
+  "client_label": "Гражданин К. (вымышленное лицо)",
+  "synthetic": true,
+  "created": "2026-11-17",
+  "updated": "2026-11-17 18:00",
+  "deadline": "2026-11-24",
+  "status": "done",
+  "current_stage": "",
+  "stages": {
+    "01-priem": "done",
+    "02-proverka": "done",
+    "03-fakty": "done",
+    "04-pravo": "done",
+    "05-strategiya": "done",
+    "06-dokumenty": "done",
+    "07-redtim": "done",
+    "08-pravka": "done",
+    "09-klientu": "done",
+    "10-sroki-zhurnal": "done"
+  },
+  "route_note": "Уголовный конвейер: стадия → версия обвинения → линии защиты → ходатайства/жалобы → атака доказательств."
+}
